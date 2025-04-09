@@ -1,6 +1,6 @@
 ## Limitations and Planned Enhancements
 
-> While the system is highly functional and the AI model currently achieves a **99.20% detection accuracy**, several challenges were encountered during development:
+> While the system is highly functional and the AI model currently achieves a **99% detection accuracy**, several challenges were encountered during development:
 
 - Maintaining the model’s reliability across diverse phishing techniques  
 - Delivering a consistent and smooth experience on both mobile and web platforms  
