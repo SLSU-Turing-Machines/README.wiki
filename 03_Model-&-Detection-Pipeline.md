@@ -3,8 +3,7 @@
 <hr>
 <h1>Phishing Detection Model Documentation</h1>
 <h2>Overview</h2>
-![Buoy-Model drawio](https://github.com/user-attachments/assets/57736014-c091-405a-becc-7c34cbea9af5)
-
+<img src="https://github.com/user-attachments/assets/57736014-c091-405a-becc-7c34cbea9af5"></img>
 <p>This phishing detection system is designed using a <strong>stacked ensemble learning architecture</strong> that integrates the strengths of multiple models to enhance detection accuracy. The framework is composed of:</p>
 <ul>
 <li>
