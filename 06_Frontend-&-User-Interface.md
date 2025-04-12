@@ -19,4 +19,5 @@
 ***
 
 # UI Design Guidelines
+## Color palette 
 
