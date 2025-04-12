@@ -20,4 +20,5 @@
 
 # UI Design Guidelines
 ## Color palette 
+Buoy’s color palette is designed to balance trust, alertness, and usability, aligning with the app's core mission of promoting online safety through phishing detection. The palette emphasizes clarity and emotional cues to help users quickly interpret the app’s feedback.
 
