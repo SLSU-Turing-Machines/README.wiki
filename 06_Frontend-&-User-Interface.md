@@ -22,7 +22,7 @@
 ## Color palette 
 Buoy’s color palette is designed to balance trust, alertness, and usability, aligning with the app's core mission of promoting online safety through phishing detection. The palette emphasizes clarity and emotional cues to help users quickly interpret the app’s feedback.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Light Mode (1)](https://github.com/user-attachments/assets/404c3c62-ed48-473b-ab71-42782c93fd50)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Dark Mode (1)](https://github.com/user-attachments/assets/660ec711-8ade-44ba-b547-5021a1b51730)
+![Light Mode (1)](https://github.com/user-attachments/assets/404c3c62-ed48-473b-ab71-42782c93fd50)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Dark Mode (1)](https://github.com/user-attachments/assets/660ec711-8ade-44ba-b547-5021a1b51730)
 
 ## Typography
 The Buoy app uses the Gotham font family across all screens. We applied different font weights—Regular, Medium, and Bold—to create clear visual hierarchy and maintain a clean, modern interface.
