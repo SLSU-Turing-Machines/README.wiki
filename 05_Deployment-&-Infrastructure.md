@@ -63,7 +63,14 @@ your_dockerhub_name/buoy:v1.0 | Image name pulled from Docker Hub
 
 <h4>Sample Output (from container logs):</h4>
 <pre><code class="language-bash">Starting server...
-Running on http://0.0.0.0:8050
+API keys: {'admin': 'aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee'}
+ * Serving Flask app 'app'
+ * Debug mode: off
+INFO:werkzeug:WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.       
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8050
+ * Running on http://192.168.1.10:8050
+INFO:werkzeug:Press CTRL+C to quit
 </code></pre>
 <p>Your Flask-based phishing detection API is now live and accessible via <code inline="">http://&lt;your-server-ip&gt;:8050/buoy</code>.</p>
 <hr>
