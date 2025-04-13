@@ -1,9 +1,10 @@
----
-# Contributors
+## 10. Contributors & Acknowledgements
+
 We would like to thank all the individuals who contributed their skills and time to make this project possible.
+
 ---
 
-## Team Advisor
+### Team Advisor
 
 <div align="center">
   <img src="https://github.com/sirZz15/portfolio/blob/main/assets/profile.jpg?raw=true" width="100"><br>
@@ -13,7 +14,7 @@ We would like to thank all the individuals who contributed their skills and time
 
 ---
 
-## Team Leaders
+### Team Leaders
 
 <table align="center">
   <tr>
@@ -38,7 +39,7 @@ We would like to thank all the individuals who contributed their skills and time
 
 ---
 
-## Team Members
+### Team Members
 
 <table align="center">
   <tr>
