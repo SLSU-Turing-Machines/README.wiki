@@ -11,9 +11,9 @@ This system follows a **client-server architecture** where mobile and web client
 ```text
 +------------------------+            +--------------------------+            +-----------------------+
 |                        |            |                          |            |                       |
-|    Android Client      +----------->+                          +<-----------+     Web Client        |
-|    (Flutter Mobile App)|            |      RESTful API         |            |     (ReactJS Web App) |
-|                        |            |     (API Gateway Layer)  |            |                       |
+|    Android Client      +----------->+        RESTful API       +<-----------+     Web Client        |
+|    (Flutter Mobile App)|            |     (API Gateway Layer)  |            |     (ReactJS Web App) |
+|                        |            |                          |            |                       |
 +------------------------+            +------------+-------------+            +-----------------------+
                                                   |
                                                   |
