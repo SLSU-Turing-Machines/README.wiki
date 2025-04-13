@@ -1,5 +1,5 @@
 
-## System Architecture  
+## Overview 
 **Target Platforms:** Android (Flutter), Web (ReactJS)
 
 This system follows a **client-server architecture** where mobile and web clients communicate with a centralized API to access phishing detection and reporting services. It is designed for scalability, modularity, and platform independence, powered by AI models hosted on the cloud.
