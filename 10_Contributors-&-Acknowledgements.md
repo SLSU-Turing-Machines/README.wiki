@@ -84,6 +84,7 @@ We would like to thank all the individuals who contributed their skills and time
     <td align="center">
       <img src="https://scontent.fmnl13-4.fna.fbcdn.net/v/t39.30808-1/327017752_478206347649835_2768642510088690504_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeELPno_h272KeYJGznYRWR-2y13kJBgPRvbLXeQkGA9Gw6VYFp_kZev_JiaIOAuzkUncVp-h6a390V7yfDrlFkg&_nc_ohc=S66weEKODGgQ7kNvwFdP2JF&_nc_oc=AdnLbI-3h7XxR318oUeB1AMsHwUX1oNOU2kOdNb527c9u-0WWLZQo_SJbrhmA2MKM3fLeNURxnIc47Oj8ctzYUe6&_nc_zt=24&_nc_ht=scontent.fmnl13-4.fna&_nc_gid=YS4QYn3M5Us4r_Niksh9sA&oh=00_AfFhCWxRihhXq8t8EtxLGPWeQ2TRuURwjM6IRVNI1jSdIw&oe=68014F36" width="100"><br>
       <strong>Salud, Mary Hyacinth V.</strong><br>
+      <em>Secretary</em><br>
       <em>Backend Department</em>
     </td>
     <td align="center">
