@@ -1,4 +1,4 @@
-## 10. Contributors & Acknowledgements
+##  Contributors & Acknowledgements
 
 We would like to thank all the individuals who contributed their skills and time to make this project possible.
 
