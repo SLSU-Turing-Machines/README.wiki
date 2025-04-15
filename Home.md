@@ -1,1 +1,1 @@
-Welcome to the README wiki!
+Welcome to the Buoy wiki!
