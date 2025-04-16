@@ -79,7 +79,7 @@ We would like to thank all the individuals who contributed their skills and time
     <td align="center">
       <img src="https://scontent.fmnl13-3.fna.fbcdn.net/v/t39.30808-1/421161293_3511984439020194_1421390165120543695_n.jpg?stp=c10.0.939.939a_dst-jpg_s200x200_tt6&_nc_cat=102&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeGHgHCGtPe1IFE47cLHoj9qHFTkVcFdwCgcVORVwV3AKBoZDF7cmHU_ddhsBJ0SzXUbi0_1PmliNi3cL9jEoo96&_nc_ohc=06visGg9s08Q7kNvwFuQP4O&_nc_oc=AdnXwve8WNuBRVd1rv7cwjP8sVX18QIl4_DmQ-NAI6LV6Q8p2EtkhGxGEGIQFGpuS2kZB3uinypoFj8Tb0Wg3eLH&_nc_zt=24&_nc_ht=scontent.fmnl13-3.fna&_nc_gid=fl6YUmrXeT_yooI5ll-FQA&oh=00_AfFvWXXDPGzLuUXwe3GT8FlOKIw7I65jNMQg12P6O08uYw&oe=68014818" width="100"><br>
       <strong>Razo, Janssen Rianne G.</strong><br>
-      <em>Frontend Developer</em>
+      <em>Frontend Department</em>
     </td>
     <td align="center">
       <img src="https://scontent.fmnl13-4.fna.fbcdn.net/v/t39.30808-1/327017752_478206347649835_2768642510088690504_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeELPno_h272KeYJGznYRWR-2y13kJBgPRvbLXeQkGA9Gw6VYFp_kZev_JiaIOAuzkUncVp-h6a390V7yfDrlFkg&_nc_ohc=S66weEKODGgQ7kNvwFdP2JF&_nc_oc=AdnLbI-3h7XxR318oUeB1AMsHwUX1oNOU2kOdNb527c9u-0WWLZQo_SJbrhmA2MKM3fLeNURxnIc47Oj8ctzYUe6&_nc_zt=24&_nc_ht=scontent.fmnl13-4.fna&_nc_gid=YS4QYn3M5Us4r_Niksh9sA&oh=00_AfFhCWxRihhXq8t8EtxLGPWeQ2TRuURwjM6IRVNI1jSdIw&oe=68014F36" width="100"><br>
@@ -90,7 +90,7 @@ We would like to thank all the individuals who contributed their skills and time
     <td align="center">
       <img src="https://scontent.fmnl13-1.fna.fbcdn.net/v/t1.6435-1/82469040_2941180222647612_65954007423647744_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeG4WDF700RdfJIrSUQig1y5Bezyc4q1TfsF7PJzirVN-wlLZGpNWx-AeH5A8ePVdDpN7tqj44brY5QZwbetYbQw&_nc_ohc=6EGX3rh1IwkQ7kNvwGs8xWf&_nc_oc=AdkZQr6Lpg662TAovHa7drsdH8szOG_bZH_JwOWxo7GLrKzWBypzsCxxDY2cqmQV9bKOdma1gsaD0DyJMpcNyQ1O&_nc_zt=24&_nc_ht=scontent.fmnl13-1.fna&_nc_gid=wahNedMAPyfPaflzzQuefg&oh=00_AfHBA1UwaytyNEQotW-c53vKwMcImxYs6hCzmeEKNqy_Kg&oe=6822DDC0" width="100"><br>
       <strong>Santiago, Angel Anne A.</strong><br>
-      <em>Frontend Developer</em>
+      <em>Frontend Department</em>
     </td>
     <td align="center">
       <img src="https://scontent.fmnl13-1.fna.fbcdn.net/v/t39.30808-1/431820389_3767332223554179_1504121300403088731_n.jpg?stp=dst-jpg_s100x100_tt6&_nc_cat=103&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeFCV2VILU5ZMK26E4bSlTwi0w8H7Y7DvlDTDwftjsO-UOmc7aBYDg7qPE_CiLZ5TaO8malZprVRgfvMwLPrjxLY&_nc_ohc=DsxD1DYSWzwQ7kNvwGi5dAd&_nc_oc=AdllfEdTscN20w4SVOel36pMVUPCPvo29zJwPM-DL-n7SVnM0N7qOMZnanl8bdiFjAqtjUMvO3FsQdoskGWFfacZ&_nc_zt=24&_nc_ht=scontent.fmnl13-1.fna&_nc_gid=uNOCLTPNbDMbKAUTWvTx-A&oh=00_AfF8i-bHYQVEyw_vliWyRmwwH8Kl9tyGueTT9HsD07borw&oe=680146A0" width="100"><br>
