@@ -24,13 +24,13 @@ We would like to thank all the individuals who contributed their skills and time
       <em>Backend Department Lead</em>
     </td>
     <td align="center">
-      <img src="https://scontent.fmnl13-2.fna.fbcdn.net/v/t39.30808-1/454234176_3385776028383181_5859193809601271992_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=104&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeEaAM1T2KpHVRMO5kdor1MFSmMkiNQku2VKYySI1CS7Zdd2Je3V2-726om_kPVZigDTyrxU2dKI7JvoSIwYXkvt&_nc_ohc=1fTNrLgn4SIQ7kNvwFSRq7b&_nc_oc=AdmAjL8cpcpti8HA0f3u26j-q9eiIpaF4k6AKdSqV3Lq6UwLzbIlcj1e-cG-3j4iHaIchlrFKDIxABytZ8CD5e8c&_nc_zt=24&_nc_ht=scontent.fmnl13-2.fna&_nc_gid=MePqMV7ZZcBdrlpSKwmUKw&oh=00_AfFmEbGJdhYB8rf8oX57juVN2IK38cMrUL55RcOTLmkwzw&oe=6801314C" width="100"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D5603AQGcGyE1iI2DLw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1721886940268?e=1750291200&v=beta&t=1bvIYKAYMlw2I7YSFaZlmlP-K0aMhDSktop-8cd-gdE" width="100"><br>
       <strong>Jamilano, Aizhar T.</strong><br>
       <em>Project Manager</em><br>
       <em>Machine Learning Department Lead</em>
     </td>
     <td align="center">
-      <img src="https://scontent.fmnl13-3.fna.fbcdn.net/v/t39.30808-1/454044976_4187263881600925_7141183587578828125_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=100&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeHegEZEZ6I24be3mcvckiK3Q9Q-2c2RZvFD1D7ZzZFm8ZSbpDdgsQ7Lf4KgTmTMFrJlaCEQgreujJKQoquatWmb&_nc_ohc=0Z9BREH-8acQ7kNvwE8061W&_nc_oc=AdlEXQLZWfaOqYalCI-wZXLoH0WR5JoVI0LXc0qrZUfJVTQ8FmKDMJ7iJu-JTwUoe-bmpOPvBMv160rvXOXQpw7B&_nc_zt=24&_nc_ht=scontent.fmnl13-3.fna&_nc_gid=P76xh_Wgj2qwvfCbX5Mg2A&oh=00_AfHSSM2hdFU0eNl7FxFJTwvm33RbxYbtq40knOJfpSLvGg&oe=680155A9" width="100"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D5603AQGd_y5Hloh6KQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1723200033666?e=1750291200&v=beta&t=TsvdBpahooe4zWw5J3HDedkAPkNm3knGoMJxCfgrT0g" width="100"><br>
       <strong>Endigado, Rovie B.</strong><br>
       <em>Frontend Department Lead</em>
     </td>
@@ -54,7 +54,7 @@ We would like to thank all the individuals who contributed their skills and time
       <em>Machine Learning Department</em>
     </td>
     <td align="center">
-      <img src="https://scontent.fmnl13-4.fna.fbcdn.net/v/t39.30808-1/444483238_7612195362200504_8317933014272159233_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeHLo9Xapjkwc88cMl2-cewT93kvlUqbQHX3eS-VSptAdak84pZZEUhssBTm0ozvjs8oNV5nm0d_BEP7XvrXKFOM&_nc_ohc=ouriiSl2Y48Q7kNvwHcArjK&_nc_oc=AdmXtCX_TXeVZJtWACIwGXKoSAjUBAY3wC-EsKt4KZovwGaXUjp_hDO1Sy3-cA9In8jRIfONoqbW9us8Rglj4bRd&_nc_zt=24&_nc_ht=scontent.fmnl13-4.fna&_nc_gid=Yla5v4F53et7d0yNpx4L8A&oh=00_AfFgsQNLDtlEbUCq_0C3RcPkGw2s513R8IqyRSBxxULryw&oe=6801644A" width="100"><br>
+      <img src="https://media.licdn.com/dms/image/v2/D5603AQF6RR0JBpN-Sg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1718874402605?e=1750291200&v=beta&t=C_gJeByv4qHJzdyxjSxeWBPxiy6vuiGWiBEyUeHNNoA" width="100"><br>
       <strong>Hugo, Angelica H.</strong><br>
       <em>Frontend Department</em><br>
       <em> Machine Learning Department</em>
